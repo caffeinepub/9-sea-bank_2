@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.25rem;
+        
+        /* Formal banking palette - Dark green and charcoal on light neutrals */
+        --background: 0 0% 100%;
+        --foreground: 0 0% 15%;
+        
+        --card: 0 0% 100%;
+        --card-foreground: 0 0% 15%;
+        
+        --popover: 0 0% 100%;
+        --popover-foreground: 0 0% 15%;
+        
+        --primary: 160 45% 25%;
+        --primary-foreground: 0 0% 100%;
+        
+        --secondary: 0 0% 96%;
+        --secondary-foreground: 0 0% 15%;
+        
+        --muted: 0 0% 96%;
+        --muted-foreground: 0 0% 45%;
+        
+        --accent: 160 30% 92%;
+        --accent-foreground: 160 45% 25%;
+        
+        --destructive: 0 72% 51%;
+        --destructive-foreground: 0 0% 100%;
+        
+        --border: 0 0% 90%;
+        --input: 0 0% 90%;
+        --ring: 160 45% 25%;
+        
+        --chart-1: 160 45% 35%;
+        --chart-2: 160 35% 45%;
+        --chart-3: 160 25% 55%;
+        --chart-4: 160 15% 65%;
+        --chart-5: 160 10% 75%;
+    }
+
+    .dark {
+        --background: 0 0% 10%;
+        --foreground: 0 0% 95%;
+        
+        --card: 0 0% 12%;
+        --card-foreground: 0 0% 95%;
+        
+        --popover: 0 0% 12%;
+        --popover-foreground: 0 0% 95%;
+        
+        --primary: 160 40% 70%;
+        --primary-foreground: 0 0% 10%;
+        
+        --secondary: 0 0% 18%;
+        --secondary-foreground: 0 0% 95%;
+        
+        --muted: 0 0% 18%;
+        --muted-foreground: 0 0% 60%;
+        
+        --accent: 160 30% 20%;
+        --accent-foreground: 160 40% 70%;
+        
+        --destructive: 0 62% 45%;
+        --destructive-foreground: 0 0% 95%;
+        
+        --border: 0 0% 20%;
+        --input: 0 0% 20%;
+        --ring: 160 40% 70%;
+        
+        --chart-1: 160 40% 60%;
+        --chart-2: 160 35% 50%;
+        --chart-3: 160 30% 40%;
+        --chart-4: 160 25% 30%;
+        --chart-5: 160 20% 25%;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-semibold tracking-tight;
+    }
+    
+    h1 {
+        @apply text-4xl;
+    }
+    
+    h2 {
+        @apply text-3xl;
+    }
+    
+    h3 {
+        @apply text-2xl;
+    }
+}

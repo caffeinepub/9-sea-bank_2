@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Website/app UI project for \"9 Sea Bank\" including a login screen and updated, more formal color/design formatting.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-standardize-the-app-s-color-definitions-by-switching-to-a-single-consistent-color-format-across-the-frontend-use-css-variables-defined-in-hsl-for-the-design-system-and-ensure-tailwind-utility-colors-reference-these-tokens-rather-than-ad-hoc-hex-rgb-values",
+      "title": "Standardize the app’s color definitions by switching to a single, consistent color format across the frontend (use CSS variables defined in HSL for the design system), and ensure Tailwind utility colors reference these tokens rather than ad-hoc hex/rgb values.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-overall-ui-styling-to-a-more-formal-bank-appropriate-theme-and-apply-it-consistently-typography-spacing-component-shape-shadows-and-interaction-states-using-a-cohesive-palette-that-avoids-blue-purple-unless-explicitly-requested",
+      "title": "Update the overall UI styling to a more formal, bank-appropriate theme and apply it consistently (typography, spacing, component shape, shadows, and interaction states), using a cohesive palette that avoids blue/purple unless explicitly requested.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-rename-the-website-app-branding-to-9-sea-bank-wherever-it-appears-in-the-ui-e-g-header-login-screen-title-and-in-browser-visible-metadata-document-title",
+      "title": "Rename the website/app branding to “9 Sea Bank” wherever it appears in the UI (e.g., header, login screen title) and in browser-visible metadata (document title).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-login-screen-that-allows-users-to-sign-in-using-internet-identity-and-provide-a-clear-signed-in-vs-signed-out-state-in-the-ui",
+      "title": "Add a login screen that allows users to sign in using Internet Identity, and provide a clear signed-in vs signed-out state in the UI.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-brand-imagery-assets-and-render-them-in-the-ui-store-in-frontend-public-assets-generated-including-a-wordmark-logo-and-favicon-that-match-the-formal-9-sea-bank-theme",
+      "title": "Add generated static brand imagery assets and render them in the UI (store in frontend/public/assets/generated), including a wordmark logo and favicon that match the formal “9 Sea Bank” theme.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-login-flow-so-the-app-no-longer-requires-internet-identity-authentication-to-access-the-main-ui-the-app-should-load-directly-into-the-main-previously-signed-in-home-content-without-showing-a-login-screen",
+      "title": "Remove the login flow so the app no longer requires Internet Identity authentication to access the main UI; the app should load directly into the main (previously signed-in) home content without showing a login screen.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-all-user-facing-sign-in-sign-out-ui-elements-and-identity-dependent-account-ui-e-g-account-dropdown-principal-display-sign-out-action-so-there-is-no-login-related-interface-in-the-header-or-pages",
+      "title": "Remove all user-facing sign-in/sign-out UI elements and identity-dependent account UI (e.g., account dropdown, principal display, sign-out action) so there is no login-related interface in the header or pages.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-2",
+      "summary": "Update color scheme/color formatting",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Make the design more formal",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Rename the website to \"9 Sea Bank\"",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "9 Sea Bank",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

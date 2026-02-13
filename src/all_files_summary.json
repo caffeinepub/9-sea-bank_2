@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no backend logic.",
+  "feature_evidence.json": "Feature evidence listing removed authentication UI and direct app loading behavior.",
+  "frontend-file-summaries.txt": "Prewritten summaries for various frontend files and UI components.",
+  "frontend/index.css": "Tailwind base styles with HSL tokens and light/dark theme variables.",
+  "frontend/index.html": "HTML entry loading the React app with bank title and favicon.",
+  "frontend/src/App.tsx": "Renders SignedInHome inside BankLayout with no auth gating.",
+  "frontend/src/components/AccountPanel.tsx": "Empty component file.",
+  "frontend/src/components/BankFooter.tsx": "Footer showing copyright and caffeine.ai link with tracking.",
+  "frontend/src/components/BankHeader.tsx": "Header displaying the 9 Sea Bank wordmark without account actions.",
+  "frontend/src/components/BankLayout.tsx": "Layout wrapper combining header, main content, and footer.",
+  "frontend/src/hooks/useActor.ts": "React Query hook creating a backend actor based on identity state.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Full Internet Identity context provider handling login, stored identities, and status.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder for backend-related React Query hooks.",
+  "frontend/src/index.css": "Alternate Tailwind theme with a green banking palette and typography rules.",
+  "frontend/src/lib/utils.ts": "Utility merging class names with clsx and tailwind-merge.",
+  "frontend/src/main.tsx": "App bootstrap with QueryClient and InternetIdentityProvider.",
+  "frontend/src/pages/LoginScreen.tsx": "Full Internet Identity login UI with status handling and branding.",
+  "frontend/src/pages/SignedInHome.tsx": "Renders the signed-in dashboard with summary cards for balance, accounts, cards, investments, and a placeholder recent activity section.",
+  "frontend/tailwind.config.js": "Tailwind configuration defining theme tokens, extended colors, container settings, animations, and plugins for typography, container queries, and animations.",
+  "project_state.json": "JSON file describing the project's state, existing features, requirements, and metadata for the 9 Sea Bank UI project."
+}

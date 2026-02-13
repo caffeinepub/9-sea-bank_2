@@ -1,0 +1,49 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Remove Internet Identity login gating from the UI",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Remove Internet Identity-based login gating so the app loads directly into the main home UI without ever showing the login screen.",
+      "acceptanceCriteria": [
+        "When loading the app in a fresh browser session, the LoginScreen is never shown.",
+        "The root App component does not conditionally route to the login screen based on identity state.",
+        "The main content renders successfully even when no Internet Identity is present."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Remove dependency on Internet Identity state for initial rendering (stop using identity/isInitializing to gate UI). Always render the main home content within BankLayout so the app loads directly without showing LoginScreen."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Remove all sign-in/sign-out controls and identity-dependent account UI from the header and pages (no principal display, no Internet Identity explanatory text).",
+      "acceptanceCriteria": [
+        "The header does not display an account panel or any sign-in/sign-out controls.",
+        "The home page content does not display the user Principal ID or any Internet Identity explanatory text.",
+        "There are no visible buttons/labels such as “Sign In”, “Sign Out”, “Sign In with Internet Identity”, or “Connecting...” in the UI."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BankHeader.tsx",
+          "operation": "modify",
+          "description": "Remove Internet Identity hook usage and eliminate conditional rendering of identity-dependent account controls; render only the non-auth header content (wordmark) with no account panel."
+        },
+        {
+          "path": "frontend/src/pages/SignedInHome.tsx",
+          "operation": "modify",
+          "description": "Remove Internet Identity hook usage and delete all identity-dependent UI sections (principal ID display and any Internet Identity explanatory copy) so the page renders as a generic dashboard for all users."
+        },
+        {
+          "path": "frontend/src/components/AccountPanel.tsx",
+          "operation": "delete",
+          "description": "Remove the account dropdown UI that exposes principal and provides sign-out, ensuring no sign-out or account identity UI remains in the app."
+        }
+      ]
+    }
+  ]
+}

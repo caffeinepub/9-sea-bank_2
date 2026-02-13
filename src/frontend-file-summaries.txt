@@ -1,0 +1,18 @@
+{
+  "frontend/src/index.css": "Global styles with HSL-based color tokens for a formal banking theme using dark green and charcoal colors, supporting both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration updated to use HSL color format with CSS variables, formal typography, and refined shadow/spacing tokens.",
+  "frontend/index.html": "HTML entry point with \"9 Sea Bank\" title and favicon reference to the generated asset.",
+  "frontend/src/App.tsx": "Main application component that renders the bank dashboard directly within BankLayout without any authentication gating.",
+  "frontend/src/components/BankLayout.tsx": "Layout wrapper component that provides consistent header, main content area, and footer structure for authenticated views.",
+  "frontend/src/components/BankHeader.tsx": "Header component displaying only the 9 Sea Bank wordmark logo with no account controls or authentication UI.",
+  "frontend/src/components/BankFooter.tsx": "Footer component with copyright notice and caffeine.ai attribution with proper UTM tracking.",
+  "frontend/src/components/AccountPanel.tsx": "Dropdown menu component showing the user's principal ID and providing a sign-out action.",
+  "frontend/src/pages/LoginScreen.tsx": "Dedicated login screen with Internet Identity authentication, displaying the 9 Sea Bank branding and secure sign-in flow.",
+  "frontend/src/pages/SignedInHome.tsx": "Main dashboard view showing account overview cards and recent activity placeholder without any identity-dependent UI or principal ID display.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks to interact with backend (currently empty as backend has no methods).",
+  "frontend/src/components/ui/button.tsx": "Shadcn UI button component with variants and sizes using HSL color tokens.",
+  "frontend/src/components/ui/card.tsx": "Shadcn UI card component with header, content, and footer sections using HSL color tokens.",
+  "frontend/src/components/ui/dropdown-menu.tsx": "Shadcn UI dropdown menu component with full Radix UI primitives support using HSL color tokens.",
+  "frontend/src/components/ui/alert.tsx": "Shadcn UI alert component with default and destructive variants using HSL color tokens.",
+  "frontend/src/lib/utils.ts": "Utility function for merging Tailwind CSS classes using clsx and tailwind-merge."
+}

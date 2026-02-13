@@ -1,0 +1,66 @@
+{
+  "kind": "build_request",
+  "title": "Remove login / Internet Identity gating from the UI",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Remove the login flow so the app no longer requires Internet Identity authentication to access the main UI; the app should load directly into the main (previously signed-in) home content without showing a login screen.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "remove login"
+        ]
+      },
+      "acceptanceCriteria": [
+        "When loading the app in a fresh browser session, the LoginScreen is never shown.",
+        "The root App component does not conditionally route to the login screen based on identity state.",
+        "The main content renders successfully even when no Internet Identity is present."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Remove all user-facing sign-in/sign-out UI elements and identity-dependent account UI (e.g., account dropdown, principal display, sign-out action) so there is no login-related interface in the header or pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "remove login"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The header does not display an account panel or any sign-in/sign-out controls.",
+        "The home page content does not display the user Principal ID or any Internet Identity explanatory text.",
+        "There are no visible buttons/labels such as “Sign In”, “Sign Out”, “Sign In with Internet Identity”, or “Connecting...” in the UI."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui (read-only shadcn UI sources).",
+    "Do not modify immutable hook/provider bootstrapping files (e.g., frontend/src/main.tsx and the Internet Identity hook files); instead, update app components to no longer depend on them."
+  ],
+  "nonGoals": [
+    "Removing Internet Identity provider wiring from the application bootstrap.",
+    "Implementing a replacement authentication method.",
+    "Adding new backend functionality or persistence."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

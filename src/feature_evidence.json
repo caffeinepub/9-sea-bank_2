@@ -1,0 +1,43 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-remove-the-login-flow-so-the-app-no-longer-requires-internet-identity-authentication-to-access-the-main-ui-the-app-should-load-directly-into-the-main-previously-signed-in-home-content-without-showing-a-login-screen",
+      "featureTitle": "Remove the login flow so the app no longer requires Internet Identity authentication to access the main UI; the app should load directly into the main (previously signed-in) home content without showing a login screen.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-remove-all-user-facing-sign-in-sign-out-ui-elements-and-identity-dependent-account-ui-e-g-account-dropdown-principal-display-sign-out-action-so-there-is-no-login-related-interface-in-the-header-or-pages",
+      "featureTitle": "Remove all user-facing sign-in/sign-out UI elements and identity-dependent account UI (e.g., account dropdown, principal display, sign-out action) so there is no login-related interface in the header or pages.",
+      "files": [
+        "frontend/src/components/AccountPanel.tsx",
+        "frontend/src/components/BankHeader.tsx",
+        "frontend/src/pages/SignedInHome.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
